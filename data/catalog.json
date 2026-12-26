@@ -756,6 +756,10 @@
       {
         "name": "Tubi",
         "url": "https://tubitv.com/movies/457982"
+      },
+      {
+        "name": "Pluto TV",
+        "url": "https://pluto.tv/us/movies/616872fc0b4e8f001a960443/"
       }
     ]
   },
@@ -3135,6 +3139,600 @@
       {
         "name": "Tubi",
         "url": "https://tubitv.com/movies/559850"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt0110912",
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "imdb_rating": 8.8,
+    "imdb_url": "https://www.imdb.com/title/tt0110912/",
+    "runtime_min": 154,
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "mpaa": "R",
+    "director": "Quentin Tarantino",
+    "cast": [
+      "John Travolta",
+      "Uma Thurman",
+      "Samuel L. Jackson",
+      "Bruce Willis"
+    ],
+    "plot": "Writer-director Quentin Tarantino delivers an iconic cast of characters in PULP FICTION, a wildly entertaining tale of violence and redemption. John Travolta, Samuel L. Jackson, Uma Thurman, and Bruce Willis star in this pop culture phenomenon.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYTViYTE3ZGQtNDBlMC00ZTAyLTkyODMtZGRiZDg0MjA2YThkXkEyXkFqcGc@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Pluto TV",
+        "url": "https://pluto.tv/us/movies/6083159eff0640001a6721ac/"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt0103767",
+    "title": "Baraka",
+    "year": 1992,
+    "imdb_rating": 8.5,
+    "imdb_url": "https://www.imdb.com/title/tt0103767/",
+    "runtime_min": 96,
+    "genres": [
+      "Documentary"
+    ],
+    "mpaa": null,
+    "director": "Ron Fricke",
+    "cast": [
+      "Patrick Disanto"
+    ],
+    "plot": "A collection of expertly photographed scenes of human life and religion.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMzAxOTgwNTAtOTM0Ny00NThkLTg0OWYtMTQwOGQ4ZDUxNTJiXkEyXkFqcGc@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Plex",
+        "url": "https://watch.plex.tv/movie/baraka-1992"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt1152758",
+    "title": "Dear Zachary: A Letter to a Son About His Father",
+    "year": 2008,
+    "imdb_rating": 8.5,
+    "imdb_url": "https://www.imdb.com/title/tt1152758/",
+    "runtime_min": 95,
+    "genres": [
+      "Biography",
+      "Crime",
+      "Documentary"
+    ],
+    "mpaa": null,
+    "director": "Kurt Kuenne",
+    "cast": [
+      "Kurt Kuenne",
+      "Kathleen Bagby",
+      "David Bagby",
+      "Suzanne Putnam"
+    ],
+    "plot": "In 2001, Dr. Andrew Bagby was murdered. The prime suspect, his ex-girlfriend, fled to Canada, while pregnant with Andrew's child.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYTc3NTM1ZmQtNGI3YS00Y2JhLThiMWEtY2QxYTU3N2ZiNjNkXkEyXkFqcGc@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Tubi",
+        "url": "https://tubitv.com/movies/513790"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt0770802",
+    "title": "Samsara",
+    "year": 2011,
+    "imdb_rating": 8.4,
+    "imdb_url": "https://www.imdb.com/title/tt0770802/",
+    "runtime_min": 102,
+    "genres": [
+      "Documentary",
+      "Music"
+    ],
+    "mpaa": "PG-13",
+    "director": "Ron Fricke",
+    "cast": [
+      "Balinese Tari Legong Dancers",
+      "Ni Made Megahadi Pratiwi",
+      "Puti Sri Candra Dewi",
+      "Putu Dinda Pratika"
+    ],
+    "plot": "Filmed over nearly five years in twenty-five countries on five continents, and shot on seventy-millimetre film, Samsara transports us to the varied worlds of sacred grounds, disaster zones, industrial complexes, and natural wonders.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNjQwYTEzYjctMzExNC00MjY0LWExODktNWFhY2U0NjNjZjA3XkEyXkFqcGc@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Plex",
+        "url": "https://watch.plex.tv/movie/samsara-2011"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt1313104",
+    "title": "The Cove",
+    "year": 2009,
+    "imdb_rating": 8.4,
+    "imdb_url": "https://www.imdb.com/title/tt1313104/",
+    "runtime_min": 92,
+    "genres": [
+      "Biography",
+      "Crime",
+      "Documentary"
+    ],
+    "mpaa": "PG-13",
+    "director": "Louie Psihoyos",
+    "cast": [
+      "Richard O'Barry",
+      "Louie Psihoyos",
+      "Hardy Jones",
+      "Michael Illiff"
+    ],
+    "plot": "Using state-of-the-art equipment, a group of activists, led by renowned dolphin trainer Ric O'Barry, infiltrate a cove near Taijii, Japan to expose both a shocking instance of animal abuse and a serious threat to human health.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTc3Nzg2NzM5MF5BMl5BanBnXkFtZTcwMTYwMjU2Mg@@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Plex",
+        "url": "https://watch.plex.tv/movie/the-cove-2009"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt0112573",
+    "title": "Braveheart",
+    "year": 1995,
+    "imdb_rating": 8.3,
+    "imdb_url": "https://www.imdb.com/title/tt0112573/",
+    "runtime_min": 178,
+    "genres": [
+      "Drama",
+      "War"
+    ],
+    "mpaa": "R",
+    "director": "Mel Gibson",
+    "cast": [
+      "Mel Gibson",
+      "Sophie Marceau",
+      "Patrick McGoohan",
+      "Angus Macfadyen"
+    ],
+    "plot": "William Wallace, a commoner, unites the 13th-century Scots in their battle to overthrow English rule.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNGMxZDBhNGQtYTZlNi00N2UzLWI4NDEtNmUzNWM2NTdmZDA0XkEyXkFqcGc@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Pluto TV",
+        "url": "https://pluto.tv/us/movies/5a9da845fb6f2f17481afacd/"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt0180093",
+    "title": "Requiem for a Dream",
+    "year": 2000,
+    "imdb_rating": 8.3,
+    "imdb_url": "https://www.imdb.com/title/tt0180093/",
+    "runtime_min": 102,
+    "genres": [
+      "Drama"
+    ],
+    "mpaa": "R",
+    "director": "Darren Aronofsky",
+    "cast": [
+      "Ellen Burstyn",
+      "Jared Leto",
+      "Jennifer Connelly",
+      "Marlon Wayans"
+    ],
+    "plot": "The intertwined lives of four people unravel in a gut-wrenching story about addiction and the damage it inflicts on them and those around them.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BN2ZlMjIzZjctYzA2My00ZWYyLWI4ZjctMGI2NWYyNzFiZjAwXkEyXkFqcGc@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Tubi",
+        "url": "https://tubitv.com/movies/399691"
+      },
+      {
+        "name": "Plex",
+        "url": "https://watch.plex.tv/movie/requiem-for-a-dream-2000"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt1645089",
+    "title": "Inside Job",
+    "year": 2010,
+    "imdb_rating": 8.2,
+    "imdb_url": "https://www.imdb.com/title/tt1645089/",
+    "runtime_min": 109,
+    "genres": [
+      "Crime",
+      "Documentary"
+    ],
+    "mpaa": "PG-13",
+    "director": "Charles Ferguson",
+    "cast": [
+      "Matt Damon",
+      "Gylfi Zoega",
+      "Andri Snær Magnason",
+      "Sigridur Benediktsdottir"
+    ],
+    "plot": "This Oscar-winning, comprehensive documentary illuminates the causes of the global financial crisis of 2008 and what could have prevented it.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTQ3MjkyODA2Nl5BMl5BanBnXkFtZTcwNzQxMTU4Mw@@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Tubi",
+        "url": "https://tubitv.com/movies/100039095"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt0119488",
+    "title": "L.A. Confidential",
+    "year": 1997,
+    "imdb_rating": 8.2,
+    "imdb_url": "https://www.imdb.com/title/tt0119488/",
+    "runtime_min": 138,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Mystery"
+    ],
+    "mpaa": "R",
+    "director": "Curtis Hanson",
+    "cast": [
+      "Kevin Spacey",
+      "Russell Crowe",
+      "Guy Pearce",
+      "Kim Basinger"
+    ],
+    "plot": "As corruption grows in 1950s Los Angeles, three policemen - one strait-laced, one brutal, and one sleazy - investigate a series of murders with their own brand of justice.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BODdiMjY1OGYtNDk0NC00NGQ1LWI4MDItOTJhMTM0YjE1YTAzXkEyXkFqcGc@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Plex",
+        "url": "https://watch.plex.tv/movie/l-a-confidential-1997"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt0477348",
+    "title": "No Country for Old Men",
+    "year": 2007,
+    "imdb_rating": 8.2,
+    "imdb_url": "https://www.imdb.com/title/tt0477348/",
+    "runtime_min": 122,
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "mpaa": "R",
+    "director": "Ethan Coen, Joel Coen",
+    "cast": [
+      "Tommy Lee Jones",
+      "Javier Bardem",
+      "Josh Brolin",
+      "Woody Harrelson"
+    ],
+    "plot": "Winners of four Academy Awards, including Best Picture, filmmakers Joel and Ethan Coen (FARGO) bring to the screen a thrilling bestseller in which the irresistible stolen loot from a crime scene sets off an unstoppable chain reaction of violence.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjA5Njk3MjM4OV5BMl5BanBnXkFtZTcwMTc5MTE1MQ@@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Pluto TV",
+        "url": "https://pluto.tv/us/movies/613fccc2766f2a00142e6a54/"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt0120382",
+    "title": "The Truman Show",
+    "year": 1998,
+    "imdb_rating": 8.2,
+    "imdb_url": "https://www.imdb.com/title/tt0120382/",
+    "runtime_min": 103,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "mpaa": "PG",
+    "director": "Peter Weir",
+    "cast": [
+      "Jim Carrey",
+      "Ed Harris",
+      "Laura Linney",
+      "Noah Emmerich"
+    ],
+    "plot": "Truman doesn’t realize that his quaint hometown is a giant studio set run by a visionary producer/director/creator (Ed Harris), that folks living and working there are Hollywood actors, and that even his incessantly bubbly wife is a contract player.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzA3ZjZlNzYtMTdjMy00NjMzLTk5ZGYtMTkyYzNiOGM1YmM3XkEyXkFqcGc@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Pluto TV",
+        "url": "https://pluto.tv/us/movies/602abc2e41fd63001a5a76da/"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt0395169",
+    "title": "Hotel Rwanda",
+    "year": 2004,
+    "imdb_rating": 8.1,
+    "imdb_url": "https://www.imdb.com/title/tt0395169/",
+    "runtime_min": 121,
+    "genres": [
+      "Biography",
+      "Drama",
+      "History"
+    ],
+    "mpaa": "PG-13",
+    "director": "Terry George",
+    "cast": [
+      "Don Cheadle",
+      "Sophie Okonedo",
+      "Joaquin Phoenix",
+      "Xolani Mali"
+    ],
+    "plot": "Hutu Paul Rusesabagina risks his and his family’s lives to harbor over 1,500 Tutsi refugees at his posh Rwandan hotel during the 1994 genocide.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BY2FmMWRmZmQtN2IzMS00OGVmLWFmNjktMTM0YWQzODcwYTEwXkEyXkFqcGc@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Tubi",
+        "url": "https://tubitv.com/movies/310136"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt1895587",
+    "title": "Spotlight",
+    "year": 2015,
+    "imdb_rating": 8.1,
+    "imdb_url": "https://www.imdb.com/title/tt1895587/",
+    "runtime_min": 129,
+    "genres": [
+      "Biography",
+      "Crime",
+      "Drama"
+    ],
+    "mpaa": "R",
+    "director": "Tom McCarthy",
+    "cast": [
+      "Mark Ruffalo",
+      "Michael Keaton",
+      "Rachel McAdams",
+      "Liev Schreiber"
+    ],
+    "plot": "When the Boston Globe's tenacious \"Spotlight\" team of reporters delves into allegations of abuse in the Catholic Church, their year-long investigation uncovers a decades-long cover-up at the highest levels of Boston's religious, legal, and government establishment, touching off a wave of revelations around the world.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjIyOTM5OTIzNV5BMl5BanBnXkFtZTgwMDkzODE2NjE@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Plex",
+        "url": "https://watch.plex.tv/movie/spotlight-2015-16"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt1856101",
+    "title": "Blade Runner 2049",
+    "year": 2017,
+    "imdb_rating": 8.0,
+    "imdb_url": "https://www.imdb.com/title/tt1856101/",
+    "runtime_min": 164,
+    "genres": [
+      "Action",
+      "Drama",
+      "Mystery"
+    ],
+    "mpaa": "R",
+    "director": "Denis Villeneuve",
+    "cast": [
+      "Harrison Ford",
+      "Ryan Gosling",
+      "Ana de Armas",
+      "Dave Bautista"
+    ],
+    "plot": "Harrison Ford reprises his iconic role as a relentless blade runner hunting down escaped replicants in a dystopian 21st-century Los Angeles.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BNzA1Njg4NzYxOV5BMl5BanBnXkFtZTgwODk5NjU3MzI@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Pluto TV",
+        "url": "https://pluto.tv/us/movies/6ae0ec49e92f4736331ab7c7/"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt0450259",
+    "title": "Blood Diamond",
+    "year": 2006,
+    "imdb_rating": 8.0,
+    "imdb_url": "https://www.imdb.com/title/tt0450259/",
+    "runtime_min": 143,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Thriller"
+    ],
+    "mpaa": "R",
+    "director": "Edward Zwick",
+    "cast": [
+      "Leonardo DiCaprio",
+      "Djimon Hounsou",
+      "Jennifer Connelly",
+      "Kagiso Kuypers"
+    ],
+    "plot": "As civil war rages through 1990s Sierra Leone, a white South African mercenary (Leonardo DiCaprio), a black Mende fisherman (Djimon Hounsou), and an American journalist (Jennifer Connelly) are brought together on a common quest to recover a rare gem.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BOGYzOGI0YTUtNTAwYy00M2JhLTgyODEtMjlhZTk1Yzc5ZTBhXkEyXkFqcGc@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Pluto TV",
+        "url": "https://pluto.tv/us/movies/5bad6afcbddffa3d2c472c93/"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt0099348",
+    "title": "Dances with Wolves",
+    "year": 1990,
+    "imdb_rating": 8.0,
+    "imdb_url": "https://www.imdb.com/title/tt0099348/",
+    "runtime_min": 181,
+    "genres": [
+      "Adventure",
+      "Drama",
+      "Western"
+    ],
+    "mpaa": "PG-13",
+    "director": "Kevin Costner",
+    "cast": [
+      "Kevin Costner",
+      "Mary McDonnell",
+      "Graham Greene",
+      "Rodney A. Grant"
+    ],
+    "plot": "A Civil War hero at a remote frontier outpost befriends a Native American tribe, but his growing bond puts him at odds with the U.S. Army.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTY3OTI5NDczN15BMl5BanBnXkFtZTcwNDA0NDY3Mw@@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Tubi",
+        "url": "https://tubitv.com/movies/306927"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt0861739",
+    "title": "Elite Squad",
+    "year": 2007,
+    "imdb_rating": 8.0,
+    "imdb_url": "https://www.imdb.com/title/tt0861739/",
+    "runtime_min": 115,
+    "genres": [
+      "Action",
+      "Crime",
+      "Drama"
+    ],
+    "mpaa": "R",
+    "director": "José Padilha",
+    "cast": [
+      "Wagner Moura",
+      "André Ramiro",
+      "Caio Junqueira",
+      "Milhem Cortaz"
+    ],
+    "plot": "In 1997, before the visit of the pope to Rio de Janeiro, Captain Nascimento from BOPE (Special Police Operations Battalion) is assigned to eliminate the risks of the drug dealers in a dangerous slum nearby where the pope intends to be lodged.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BZjU3Yzk3NzctYWNiNy00YWMzLThiOGItODc3NmEzODBkYjRmXkEyXkFqcGc@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Plex",
+        "url": "https://watch.plex.tv/movie/elite-squad-2007"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt1065073",
+    "title": "Boyhood",
+    "year": 2014,
+    "imdb_rating": 7.9,
+    "imdb_url": "https://www.imdb.com/title/tt1065073/",
+    "runtime_min": 165,
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "mpaa": "R",
+    "director": "Richard Linklater",
+    "cast": [
+      "Ellar Coltrane",
+      "Patricia Arquette",
+      "Ethan Hawke",
+      "Elijah Smith"
+    ],
+    "plot": "Richard Linklater's acclaimed hit, filmed over twelve years with the same cast, is a groundbreaking celebration of life, growing up, and parenting.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMTYzNDc2MDc0N15BMl5BanBnXkFtZTgwOTcwMDQ5MTE@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Tubi",
+        "url": "https://tubitv.com/movies/676725"
+      },
+      {
+        "name": "Plex",
+        "url": "https://watch.plex.tv/movie/boyhood-2014-1"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt0796366",
+    "title": "Star Trek",
+    "year": 2009,
+    "imdb_rating": 7.9,
+    "imdb_url": "https://www.imdb.com/title/tt0796366/",
+    "runtime_min": 127,
+    "genres": [
+      "Action",
+      "Adventure",
+      "Sci-Fi"
+    ],
+    "mpaa": "PG-13",
+    "director": "J.J. Abrams",
+    "cast": [
+      "Chris Pine",
+      "Zachary Quinto",
+      "Simon Pegg",
+      "Leonard Nimoy"
+    ],
+    "plot": "The greatest adventure of all time begins with Star Trek, the incredible story of a young crew's maiden voyage onboard the most advanced starship ever created: the U.S.S. Enterprise.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BMjE5NDQ5OTE4Ml5BMl5BanBnXkFtZTcwOTE3NDIzMw@@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Pluto TV",
+        "url": "https://pluto.tv/us/movies/616873020b4e8f001a9604d4/"
+      }
+    ]
+  },
+  {
+    "imdb_id": "tt13238346",
+    "title": "Past Lives",
+    "year": 2023,
+    "imdb_rating": 7.8,
+    "imdb_url": "https://www.imdb.com/title/tt13238346/",
+    "runtime_min": 105,
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "mpaa": "PG-13",
+    "director": "Celine Song",
+    "cast": [
+      "Greta Lee",
+      "Teo Yoo",
+      "John Magaro",
+      "Moon Seung-ah"
+    ],
+    "plot": "Nora & Hae Sung, two deeply connected childhood friends, are wrest apart after Nora's family emigrates from South Korea. Decades later, they are reunited for one fateful week as they confront destiny, love, and the choices that make a life.",
+    "poster_url": "https://m.media-amazon.com/images/M/MV5BYjQyMTNhNjUtN2VmYy00NWRhLTkwOTctMGVmNTBmNDIxYjZhXkEyXkFqcGc@._V1_.jpg",
+    "added_at": "2026-12-26",
+    "sources": [
+      {
+        "name": "Pluto TV",
+        "url": "https://pluto.tv/us/movies/69e006292237f29176c3e82b/"
       }
     ]
   }
